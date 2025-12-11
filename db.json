@@ -1,0 +1,114 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Inception",
+      "year": 2010,
+      "genre": ["Sci-Fi", "Action", "Thriller"],
+      "rating": 4.8,
+      "review": "A thief who steals corporate secrets through dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_.jpg",
+      "trailer": "https://www.youtube.com/embed/YoHD9XEInc0",
+      "recommended": true
+    },
+    {
+      "id": 2,
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+      "genre": ["Drama", "Crime"],
+      "rating": 4.9,
+      "review": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDE3ODcxYzMtY2YzZC00NmNlLWJiNDMtZDViZWM2MzIxZDYwXkEyXkFqcGdeQXVyNjAwNDUxODI@._V1_.jpg",
+      "trailer": "https://www.youtube.com/embed/6hB3S9bIaco",
+      "recommended": true
+    },
+    {
+      "id": 3,
+      "title": "The Dark Knight",
+      "year": 2008,
+      "genre": ["Action", "Crime", "Drama"],
+      "rating": 4.9,
+      "review": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_.jpg",
+      "trailer": "https://www.youtube.com/embed/EXeTwQWrcwY",
+      "recommended": true
+    },
+    {
+      "id": 4,
+      "title": "Pulp Fiction",
+      "year": 1994,
+      "genre": ["Crime", "Drama"],
+      "rating": 4.7,
+      "review": "The lives of two mob hitmen, a boxer, a gangster and his wife intertwine in four tales of violence and redemption.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNGNhMDIzZTUtNTBlZi00MTRlLWFjM2ItYzViMjE3YzI5MjljXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_.jpg",
+      "trailer": "https://www.youtube.com/embed/s7EdQ4FqbhY",
+      "recommended": true
+    },
+    {
+      "id": 5,
+      "title": "Parasite",
+      "year": 2019,
+      "genre": ["Comedy", "Drama", "Thriller"],
+      "rating": 4.6,
+      "review": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYWZjMjk3ZTItODQ2ZC00NTY5LWE0ZDYtZTI3MjcwN2Q5NTVkXkEyXkFqcGdeQXVyODk4OTc3MTY@._V1_.jpg",
+      "trailer": "https://www.youtube.com/embed/5xH0HfJHsaY",
+      "recommended": true
+    },
+    {
+      "id": 6,
+      "title": "Interstellar",
+      "year": 2014,
+      "genre": ["Adventure", "Drama", "Sci-Fi"],
+      "rating": 4.7,
+      "review": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjdkOTU3MDktN2IxOS00OGEyLWFmMjktY2FiMmZkNWIyODZiXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg",
+      "trailer": "https://www.youtube.com/embed/zSWdZVtXT7E",
+      "recommended": true
+    },
+    {
+      "id": 7,
+      "title": "The Godfather",
+      "year": 1972,
+      "genre": ["Crime", "Drama"],
+      "rating": 4.9,
+      "review": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BM2MyNjYxNmUtYTAwNi00MTYxLWJmNWYtYzZlODY3ZTk3OTFlXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_.jpg",
+      "trailer": "https://www.youtube.com/embed/sY1S34973zA",
+      "recommended": true
+    },
+    {
+      "id": 8,
+      "title": "Spirited Away",
+      "year": 2001,
+      "genre": ["Animation", "Adventure", "Family"],
+      "rating": 4.5,
+      "review": "During her family's move to the suburbs, a sullen 10-year-old girl wanders into a world ruled by gods, witches, and spirits.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjlmZmI5MDctNDE2YS00YWE0LWE5ZWItZDBhYWQ0NTcxNWRhXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg",
+      "trailer": "https://www.youtube.com/embed/ByXuk9QqQkk",
+      "recommended": true
+    },
+    {
+      "id": 9,
+      "title": "Avengers: Endgame",
+      "year": 2019,
+      "genre": ["Action", "Adventure", "Drama"],
+      "rating": 4.6,
+      "review": "After the devastating events of Infinity War, the Avengers assemble once more to reverse Thanos' actions.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_.jpg",
+      "trailer": "https://www.youtube.com/embed/TcMBFSGVi1c",
+      "recommended": true
+    },
+    {
+      "id": 10,
+      "title": "La La Land",
+      "year": 2016,
+      "genre": ["Comedy", "Drama", "Music"],
+      "rating": 4.3,
+      "review": "While navigating their careers in Los Angeles, a pianist and an actress fall in love while attempting to reconcile their aspirations for the future.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMzUzNDM2NzM2MV5BMl5BanBnXkFtZTgwNTM3NTg4OTE@._V1_.jpg",
+      "trailer": "https://www.youtube.com/embed/0pdqf4P9MB8",
+      "recommended": true
+    }
+  ]
+}
